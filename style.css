@@ -8,7 +8,7 @@ body { min-height:100svh; display:grid; place-items:center; padding:16px; }
 .page-stage { flex:1 1 auto; min-height:0; display:grid; place-items:center; background:#101311; overflow:hidden; position:relative; }
 .page-stage img { display:block; width:auto; height:auto; max-width:none; max-height:none; object-fit:contain; object-position:center; user-select:none; touch-action:none; transform-origin:center center; cursor:zoom-in; }
 .page-stage img.is-zoomed { cursor:grab; }
-.final-page { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:16px 18px; overflow:auto; background:#dce9df; }
+.final-page { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:16px 18px; overflow:auto; background:#b9d8c2 !important; }
 .final-page > img { width:min(52%,260px); height:auto; max-height:42%; object-fit:contain; }
 .final-copy { width:min(100%,430px); text-align:center; }
 .final-copy h1 { margin:0 0 8px; color:var(--green); font-size:clamp(20px,5vw,30px); }
