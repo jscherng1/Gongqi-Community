@@ -12,7 +12,7 @@ body { min-height:100svh; display:grid; place-items:center; padding:16px; }
 .final-page > img { width:min(52%,260px); height:auto; max-height:42%; object-fit:contain; }
 .final-copy { width:min(100%,430px); text-align:center; }
 .final-copy h1 { margin:0 0 8px; color:var(--green); font-size:clamp(20px,5vw,30px); }
-.final-copy p { margin:0; color:var(--ink); font-size:clamp(14px,3.7vw,18px); line-height:1.65; }
+.final-copy p { margin:0; color:#173d2c; font-size:clamp(14px,3.7vw,18px); line-height:1.65; }
 .final-line-button { display:grid; place-items:center; margin:12px auto 0; min-height:46px; padding:0 18px; border-radius:10px; background:#06c755; color:#fff; font-weight:700; text-decoration:none; }
 .controls { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; padding:12px 12px 8px; background:var(--cream); flex:0 0 68px; height:68px; }
 .nav-button,.line-button { min-height:44px; border:0; border-radius:10px; color:#fff; font:inherit; font-weight:700; cursor:pointer; text-decoration:none; display:grid; place-items:center; }
