@@ -27,3 +27,6 @@ body { min-height:100svh; display:grid; place-items:center; padding:16px; }
 .nav-button[hidden]{display:none!important;}
 
 .controls{grid-template-columns:1fr!important;justify-items:center!important}.controls #nextButton{grid-column:1/-1;width:min(100%,220px);justify-self:center}
+
+/* Center the single guide button */
+.controls{grid-template-columns:1fr!important;justify-items:center!important}.controls #nextButton{grid-column:1/-1;width:min(100%,220px);justify-self:center}
