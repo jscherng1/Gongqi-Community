@@ -30,7 +30,7 @@ body { min-height:100svh; display:grid; place-items:center; padding:16px; }
 .welcome-page{position:absolute;inset:0;background:#b9d8c2;z-index:2}.welcome-page[hidden]{display:none!important}
 .welcome-copy{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);width:min(calc(100% - 36px),460px);margin:0;text-align:center;color:#173d2c;font-size:clamp(16px,4.2vw,20px);line-height:1.7;font-weight:700}
 
-.welcome-cow-animation{position:absolute!important;top:5%!important;left:50%!important;transform:translateX(-50%)!important;width:200px!important;height:340px!important;max-width:none!important;max-height:none!important;object-fit:fill!important;object-position:center top!important;pointer-events:none!important}
+.welcome-cow-animation{position:absolute!important;top:5%!important;left:50%!important;transform:translateX(-50%)!important;width:220px!important;height:390px!important;max-width:none!important;max-height:none!important;object-fit:fill!important;object-position:center top!important;pointer-events:none!important}
 
 
 .controls.final-page-controls{width:min(calc(100% - 24px),420px);align-self:center;grid-template-columns:repeat(2,minmax(0,1fr))}
