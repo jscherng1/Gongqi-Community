@@ -1,0 +1,10 @@
+{
+  "name": "貢旗社區互動導覽",
+  "short_name": "貢旗導覽",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101311",
+  "theme_color": "#34755c"
+}
